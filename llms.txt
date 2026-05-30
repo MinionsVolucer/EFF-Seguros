@@ -1,0 +1,18 @@
+# EFF Corretora de Seguros
+
+Site institucional da EFF Corretora de Seguros, corretora brasileira com atendimento humanizado para cotação, contratação e acompanhamento de seguros.
+
+## Rotas principais
+
+- /: página inicial com visão geral dos serviços, diferenciais, processo de atendimento, ramos de seguro, seguradoras e depoimentos.
+- /sobre-nos: informações sobre a EFF, propósito, valores e contato.
+- /politica-de-privacidade: política de privacidade em conformidade com a LGPD.
+- /politica-de-cookies: explicação sobre cookies e preferências.
+- /termos-de-uso: regras de uso do site.
+- /termos-de-servico: condições dos serviços de corretagem de seguros.
+
+## Contato
+
+- Site: https://www.effseguros.com.br
+- E-mail: contato@effseguros.com.br
+- WhatsApp: https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20EFF%2C%20pode%20me%20ajudar%3F

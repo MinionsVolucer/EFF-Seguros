@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EFF Corretora de Seguros — Protegendo o que você conquistou</title>
+  <meta name="description" content="Corretora de seguros com atendimento humanizado. Analisamos seu perfil e encontramos as melhores opções do mercado para garantir proteção, tranquilidade e economia." />
+
+  <!-- Favicon (logo EFF) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+
+  <!-- Fonte Sora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="EFF Seguros">
+        <span class="logo-mark"></span>
+        <span class="brand-text">EFF<small>SEGUROS</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="sobre-nos.html">Sobre nós</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="cotacao.html">Cotação</a>
+        <a href="blog.html">Blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20EFF%2C%20pode%20me%20ajudar%3F" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-cta">Falar conosco</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge reveal" data-reveal>
+          <span class="badge-dot"></span> Consultoria Especializada
+        </span>
+        <h1 class="reveal" data-reveal data-delay="1">
+          Proteja seu <span class="accent">patrimônio</span>, sua família e seu futuro.
+        </h1>
+        <p class="hero-sub reveal" data-reveal data-delay="2">
+          Especialistas que encontram o seguro ideal para você — com atendimento
+          humanizado e cotação gratuita em poucos minutos.
+        </p>
+
+        <ul class="hero-trust reveal" data-reveal data-delay="3">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Atendimento humanizado
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            +2.500 clientes protegidos
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Cotação gratuita em minutos
+          </li>
+        </ul>
+
+        <div class="hero-actions reveal" data-reveal data-delay="4">
+          <a href="#calculadora" class="btn btn-primary">Fazer Cotação Gratuita</a>
+          <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20especialista." target="_blank" rel="noopener" class="btn btn-ghost">Falar com Especialista</a>
+        </div>
+
+        <div class="partners-strip reveal" data-reveal data-delay="5">
+          <span class="partners-label">Seguradoras parceiras</span>
+          <div class="partners-logos">
+            <span>Porto Seguro</span>
+            <span>Tokio Marine</span>
+            <span>Too Seguros</span>
+            <span>Pottencial</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-scale" data-reveal>
+        <div class="hero-blob"></div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Família protegida e tranquila" loading="eager" />
+        </div>
+
+        <div class="float-card float-card--top">
+          <span class="fc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <strong>100% Seguro</strong>
+            <small>Proteção garantida</small>
+          </div>
+        </div>
+
+        <div class="float-card float-card--bottom">
+          <span class="fc-icon fc-icon--yellow"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+          <div>
+            <strong>5.0 no Google</strong>
+            <small>Avaliação dos clientes</small>
+          </div>
+        </div>
+
+        <div class="float-card float-card--side">
+          <span class="fc-icon fc-icon--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <div>
+            <strong>+2.500</strong>
+            <small>Clientes protegidos</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat reveal" data-reveal>
+        <span class="stat-num" data-count="12">0</span><span class="stat-suf">+</span>
+        <p>Anos de experiência</p>
+      </div>
+      <div class="stat reveal" data-reveal data-delay="1">
+        <span class="stat-num" data-count="2500">0</span><span class="stat-suf">+</span>
+        <p>Clientes protegidos</p>
+      </div>
+      <div class="stat reveal" data-reveal data-delay="2">
+        <span class="stat-num" data-count="15">0</span><span class="stat-suf">+</span>
+        <p>Seguradoras parceiras</p>
+      </div>
+      <div class="stat reveal" data-reveal data-delay="3">
+        <span class="stat-num" data-count="98">0</span><span class="stat-suf">%</span>
+        <p>Clientes satisfeitos</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CALCULADORA / COTAÇÃO ===================== -->
+  <section class="section calc" id="calculadora">
+    <div class="container calc-grid">
+      <div class="calc-intro reveal-left" data-reveal>
+        <span class="eyebrow">Cotação gratuita</span>
+        <h2>Simule seu seguro <span class="accent">agora</span></h2>
+        <p>Preencha os dados abaixo e um especialista entra em contato pelo WhatsApp com as melhores opções — <strong>sem custo e sem compromisso</strong>.</p>
+        <ul class="calc-bullets">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Resposta rápida, em poucos minutos
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Comparação entre várias seguradoras
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Atendimento humano de verdade
+          </li>
+        </ul>
+      </div>
+
+      <form class="calc-card reveal-right" data-reveal id="calcForm" novalidate>
+        <h3>Receba sua cotação</h3>
+        <div class="field">
+          <label for="calc-tipo">Tipo de seguro</label>
+          <select id="calc-tipo" name="tipo" required>
+            <option value="" disabled selected>Selecione...</option>
+            <option>Seguro Auto / Moto</option>
+            <option>Seguro Residencial</option>
+            <option>Seguro de Vida</option>
+            <option>Fiança Locatícia</option>
+            <option>Seguro Empresarial</option>
+            <option>Seguro Viagem</option>
+            <option>Consórcio</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="calc-valor">Valor aproximado do bem</label>
+          <input type="text" id="calc-valor" name="valor" inputmode="numeric" placeholder="Ex.: R$ 50.000" />
+        </div>
+        <div class="field">
+          <label for="calc-cidade">Cidade</label>
+          <input type="text" id="calc-cidade" name="cidade" placeholder="Sua cidade" required />
+        </div>
+        <div class="field">
+          <label for="calc-whats">Seu WhatsApp</label>
+          <input type="tel" id="calc-whats" name="whats" placeholder="(00) 00000-0000" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <img src="Imagens/whatsapp.png" alt="" class="btn-wpp-icon" /> Receber Cotação Gratuita
+        </button>
+        <p class="calc-note">Ao enviar, você será direcionado ao nosso WhatsApp com os dados preenchidos.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="section about" id="sobre">
+    <div class="container about-grid">
+      <div class="about-visual reveal-left" data-reveal>
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Equipe da EFF em atendimento" loading="lazy" />
+        </div>
+        <div class="about-badge-float">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <div>
+            <strong>Força Feminina</strong>
+            <small>Servir com respeito e humanização</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy reveal-right" data-reveal>
+        <span class="eyebrow">Sobre a EFF</span>
+        <h2>Empresa da <span class="accent">Força Feminina</span>.</h2>
+        <p>
+          A EFF nasce do incômodo com atendimentos inadequados na hora de contratar
+          seguros — e do desejo de transformar essa experiência em algo simples,
+          próximo e humano.
+        </p>
+        <p>
+          Temos uma pegada mais humanizada: ouvimos mais as necessidades de cada cliente e
+          simplificamos a forma de apresentar os seguros, para você entender exatamente o
+          que precisa contratar. Servimos com respeito, capacidade técnica e muita humanização.
+        </p>
+
+        <ul class="check-list">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Atendimento humanizado e personalizado</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Soluções conforme o seu perfil</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Melhor custo-benefício</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Atendimento 100% online em todo o país</li>
+        </ul>
+
+        <a href="#contato" class="btn btn-outline">Conheça Nossa História</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DIFERENCIAIS ===================== -->
+  <section class="section diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Nossos diferenciais</span>
+        <h2>Por que escolher a <span class="accent">EFF</span>?</h2>
+        <p class="section-sub">Combinamos tecnologia, conhecimento e um atendimento que coloca você no centro de tudo.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="feat-card reveal" data-reveal>
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <h3>Rápido</h3>
+          <p>Equipe disponível para te atender e te responder com brevidade.</p>
+        </article>
+        <article class="feat-card reveal" data-reveal data-delay="1">
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+          <h3>Humanizado</h3>
+          <p>Escutamos mais você e as suas reais necessidades.</p>
+        </article>
+        <article class="feat-card reveal" data-reveal data-delay="2">
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></span>
+          <h3>Prático</h3>
+          <p>Sem ofertas desnecessárias. Só o que faz sentido para você.</p>
+        </article>
+        <article class="feat-card reveal" data-reveal data-delay="3">
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span>
+          <h3>Melhor Custo-Benefício</h3>
+          <p>Equipe capacitada para encontrar a opção que cabe no seu bolso.</p>
+        </article>
+        <article class="feat-card reveal" data-reveal data-delay="4">
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg></span>
+          <h3>Atendimento no Acionamento</h3>
+          <p>Acompanhamento completo na hora de acionar o seu seguro.</p>
+        </article>
+        <article class="feat-card reveal" data-reveal data-delay="5">
+          <span class="feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+          <h3>Soluções Personalizadas</h3>
+          <p>Proteção sob medida, de acordo com o seu perfil.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMO FUNCIONA ===================== -->
+  <section class="section how" id="como-funciona">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Simples e rápido</span>
+        <h2>Como <span class="accent">funciona</span></h2>
+        <p class="section-sub">Quatro passos para você ficar protegido com tranquilidade.</p>
+      </div>
+
+      <div class="steps">
+        <div class="steps-line"></div>
+        <div class="step reveal" data-reveal>
+          <div class="step-num">1</div>
+          <h3>Contato</h3>
+          <p>Você nos conta sua necessidade.</p>
+        </div>
+        <div class="step reveal" data-reveal data-delay="1">
+          <div class="step-num">2</div>
+          <h3>Análise</h3>
+          <p>Entendemos seu perfil e objetivos.</p>
+        </div>
+        <div class="step reveal" data-reveal data-delay="2">
+          <div class="step-num">3</div>
+          <h3>Comparação</h3>
+          <p>Buscamos as melhores opções do mercado.</p>
+        </div>
+        <div class="step reveal" data-reveal data-delay="3">
+          <div class="step-num">4</div>
+          <h3>Contratação</h3>
+          <p>Você escolhe e nós cuidamos do restante.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Nossas soluções</span>
+        <h2>Seguros para cada <span class="accent">momento</span> da sua vida</h2>
+        <p class="section-sub">Proteção sob medida para você, sua família e seu negócio.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal" data-reveal>
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?auto=format&fit=crop&w=600&q=80')">
+            <span class="service-tag">Especialidade</span>
+          </div>
+          <div class="service-body">
+            <h3>Fiança Locatícia</h3>
+            <p>Nossa especialidade: garantia de aluguel sem fiador e sem burocracia.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+        <article class="service-card reveal" data-reveal data-delay="1">
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80')"></div>
+          <div class="service-body">
+            <h3>Auto, Moto e Barcos</h3>
+            <p>Proteção completa para o seu veículo, com assistência quando precisar.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+        <article class="service-card reveal" data-reveal data-delay="2">
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80')"></div>
+          <div class="service-body">
+            <h3>Residencial / Incêndio</h3>
+            <p>Seu lar e patrimônio protegidos contra imprevistos do dia a dia.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+        <article class="service-card reveal" data-reveal>
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=600&q=80')"></div>
+          <div class="service-body">
+            <h3>Seguro de Vida</h3>
+            <p>Tranquilidade para quem você ama em qualquer momento.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+        <article class="service-card reveal" data-reveal data-delay="1">
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=80')"></div>
+          <div class="service-body">
+            <h3>Seguro Viagem</h3>
+            <p>Viaje com segurança e assistência onde quer que você esteja.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+        <article class="service-card reveal" data-reveal data-delay="2">
+          <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80')"></div>
+          <div class="service-body">
+            <h3>Consórcio</h3>
+            <p>Realize seus planos de forma planejada, no seu ritmo.</p>
+            <span class="service-link">Saiba mais →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPARATIVO ===================== -->
+  <section class="section compare">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">A diferença é real</span>
+        <h2>Por que contratar com a <span class="accent">EFF</span>?</h2>
+        <p class="section-sub">Veja o que muda quando você tem uma corretora especialista do seu lado.</p>
+      </div>
+
+      <div class="compare-table reveal" data-reveal>
+        <div class="compare-col compare-col--bad">
+          <div class="compare-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+            Sem corretora
+          </div>
+          <ul>
+            <li>Você pesquisa sozinho</li>
+            <li>Menos opções de seguradoras</li>
+            <li>Suporte limitado</li>
+            <li>Preço variável e sem comparação</li>
+            <li>Burocracia por sua conta</li>
+            <li>Sozinho na hora do sinistro</li>
+          </ul>
+        </div>
+
+        <div class="compare-vs">vs</div>
+
+        <div class="compare-col compare-col--good">
+          <div class="compare-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            Com a EFF
+          </div>
+          <ul>
+            <li>Pesquisa completa feita por especialistas</li>
+            <li>Diversas seguradoras comparadas</li>
+            <li>Atendimento humano e próximo</li>
+            <li>Melhor custo-benefício garantido</li>
+            <li>Menos burocracia — cuidamos de tudo</li>
+            <li>Apoio total na gestão de sinistros</li>
+          </ul>
+          <span class="compare-badge">Recomendado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFÍCIOS ===================== -->
+  <section class="section benefits">
+    <div class="container benefits-grid">
+      <div class="benefits-visual reveal-left" data-reveal>
+        <div class="benefits-img-wrap">
+          <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=800&q=80" alt="Especialista comparando opções de seguro" loading="lazy" />
+        </div>
+      </div>
+      <div class="benefits-copy reveal-right" data-reveal>
+        <span class="eyebrow">Vantagens EFF</span>
+        <h2>Nós pesquisamos. Você escolhe com <span class="accent">tranquilidade</span>.</h2>
+        <p>Deixe a parte difícil com a gente. Comparamos seguradoras, valores e coberturas para você decidir com segurança.</p>
+        <ul class="check-list two-col">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Economia de tempo</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Comparação inteligente</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Menos burocracia</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Atendimento especializado</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Suporte pós-venda</li>
+        </ul>
+        <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20proposta." target="_blank" rel="noopener" class="btn btn-primary">Solicitar Proposta</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DIFERENCIAIS PREMIUM ===================== -->
+  <section class="section premium">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Vai muito além da venda</span>
+        <h2>O que você ganha com a <span class="accent">EFF</span></h2>
+        <p class="section-sub">Não vendemos apólices — construímos uma relação de cuidado contínuo com você.</p>
+      </div>
+
+      <div class="premium-grid">
+        <article class="premium-card reveal" data-reveal>
+          <div class="premium-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>Atendimento consultivo</h3>
+          <p>Não empurramos produtos. Entendemos seu momento e indicamos só o que faz sentido para a sua realidade.</p>
+        </article>
+        <article class="premium-card reveal" data-reveal data-delay="1">
+          <div class="premium-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Economia real</h3>
+          <p>Comparamos diversas seguradoras para encontrar a melhor cobertura pelo menor preço justo.</p>
+        </article>
+        <article class="premium-card reveal" data-reveal data-delay="2">
+          <div class="premium-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Suporte pós-venda</h3>
+          <p>Depois da contratação, seguimos com você. Dúvidas, alterações e orientações sempre que precisar.</p>
+        </article>
+        <article class="premium-card reveal" data-reveal>
+          <div class="premium-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M3 21v-5h5"/></svg>
+          </div>
+          <h3>Renovação assistida</h3>
+          <p>Avisamos com antecedência e revisamos sua apólice na renovação, garantindo que ainda é a melhor opção.</p>
+        </article>
+        <article class="premium-card reveal" data-reveal data-delay="1">
+          <div class="premium-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Gestão de sinistros</h3>
+          <p>Na hora que mais importa, você não fica sozinho. Acompanhamos todo o processo do sinistro ao seu lado.</p>
+        </article>
+        <article class="premium-card premium-card--cta reveal" data-reveal data-delay="2">
+          <h3>Pronto para começar?</h3>
+          <p>Fale com um especialista e descubra como podemos cuidar de você.</p>
+          <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20especialista%20da%20EFF." target="_blank" rel="noopener" class="btn btn-white">Falar agora</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LINHA DO TEMPO ===================== -->
+  <section class="section timeline-sec">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Passo a passo</span>
+        <h2>Como funciona o <span class="accent">atendimento</span></h2>
+        <p class="section-sub">Da primeira conversa até a emissão da apólice — tudo simples e acompanhado.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal-left" data-reveal>
+          <div class="tl-dot">1</div>
+          <div class="tl-content">
+            <h3>Você solicita a cotação</h3>
+            <p>Pelo formulário ou WhatsApp, conte o que você precisa proteger.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-reveal data-delay="1">
+          <div class="tl-dot">2</div>
+          <div class="tl-content">
+            <h3>Um especialista entra em contato</h3>
+            <p>Entendemos seu perfil e suas necessidades com atenção e cuidado.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-reveal data-delay="2">
+          <div class="tl-dot">3</div>
+          <div class="tl-content">
+            <h3>Comparamos as seguradoras</h3>
+            <p>Analisamos diversas opções do mercado para encontrar a ideal para você.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-reveal data-delay="3">
+          <div class="tl-dot">4</div>
+          <div class="tl-content">
+            <h3>Você escolhe a melhor proposta</h3>
+            <p>Apresentamos tudo de forma clara para você decidir com tranquilidade.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-reveal data-delay="4">
+          <div class="tl-dot tl-dot--final">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <div class="tl-content">
+            <h3>Emissão da apólice</h3>
+            <p>Cuidamos da burocracia e você fica protegido — com suporte sempre que precisar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PARCEIROS ===================== -->
+  <section class="section partners">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Parceiros</span>
+        <h2>As principais <span class="accent">seguradoras</span> do país</h2>
+        <p class="section-sub">Trabalhamos com as marcas mais sólidas e confiáveis do mercado.</p>
+      </div>
+      <div class="partners-cards">
+        <div class="partner-card reveal" data-reveal>Porto Seguro</div>
+        <div class="partner-card reveal" data-reveal data-delay="1">Tokio Marine</div>
+        <div class="partner-card reveal" data-reveal data-delay="2">Too Seguros</div>
+        <div class="partner-card reveal" data-reveal data-delay="3">Pottencial Seguradora</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section class="section testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section-head reveal" data-reveal>
+        <span class="eyebrow center">Depoimentos</span>
+        <h2>Histórias reais de quem encontrou <span class="accent">tranquilidade</span></h2>
+        <div class="google-rating reveal" data-reveal data-delay="1">
+          <span class="g-logo">G</span>
+          <div class="g-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span class="g-score"><strong>5.0</strong> no Google · 2 avaliações</span>
+        </div>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="track">
+          <article class="testi-card">
+            <div class="testi-top">
+              <div class="stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <span class="g-badge" title="Avaliação do Google">G</span>
+            </div>
+            <p>"Ótimo atendimento, retornos rápidos, sempre se dedicam para entregar a melhor cotação. Temos uma parceria com a EFF."</p>
+            <div class="testi-author">
+              <span class="avatar-initial" style="background:#0A3D3A">B</span>
+              <div><strong>Bem Santos Imóveis</strong><small>13/11/2023</small></div>
+            </div>
+          </article>
+          <article class="testi-card">
+            <div class="testi-top">
+              <div class="stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <span class="g-badge" title="Avaliação do Google">G</span>
+            </div>
+            <p>"Top, muito bem atendimento."</p>
+            <div class="testi-author">
+              <span class="avatar-initial" style="background:#2e9e5b">J</span>
+              <div><strong>Jonas Barcellos</strong><small>20/02/2023</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="carousel-dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta-final" id="contato">
+    <div class="container">
+      <div class="cta-box reveal-scale" data-reveal>
+        <h2>Pronto para proteger o que <span class="accent-light">realmente importa</span>?</h2>
+        <p>Fale agora com um de nossos especialistas e descubra a proteção ideal para o seu momento — sem compromisso.</p>
+        <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20EFF%2C%20pode%20me%20ajudar%3F" target="_blank" rel="noopener" class="btn btn-white btn-lg">
+          <img src="Imagens/whatsapp.png" alt="" class="btn-wpp-icon" /> Falar com um Especialista
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand brand--light">
+          <span class="logo-mark logo-mark--light"></span>
+          <span class="brand-text">EFF<small>SEGUROS</small></span>
+        </a>
+        <p>Corretora de seguros com atendimento humanizado para cotação, contratação e acompanhamento dos seus seguros.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="sobre-nos.html">Sobre Nós</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="cotacao.html">Cotação</a>
+        <a href="blog.html">Blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Soluções</h4>
+        <a href="seguro-auto.html">Seguro Auto</a>
+        <a href="seguro-vida.html">Seguro de Vida</a>
+        <a href="seguro-residencial.html">Seguro Residencial</a>
+        <a href="consorcio.html">Consórcio</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20EFF%2C%20pode%20me%20ajudar%3F" target="_blank" rel="noopener">WhatsApp: (48) 99168-6643</a>
+        <a href="mailto:contato@effseguros.com.br">contato@effseguros.com.br</a>
+        <a href="https://www.effseguros.com.br" target="_blank" rel="noopener">www.effseguros.com.br</a>
+        <a href="#">Atendemos todo o país</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 EFF Corretora de Seguros. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Política de Cookies</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOAT ===================== -->
+  <a href="https://api.whatsapp.com/send?phone=5548991686643&text=Ol%C3%A1%2C%20estou%20no%20site%20da%20EFF%2C%20pode%20me%20ajudar%3F" target="_blank" rel="noopener" class="wpp-float" aria-label="Falar no WhatsApp">
+    <img src="Imagens/whatsapp.png" alt="WhatsApp" />
+    <span class="wpp-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
