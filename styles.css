@@ -161,9 +161,14 @@ ul { list-style: none; }
 
 .partners-strip { border-top: 1px solid var(--gray-border); padding-top: 24px; }
 .partners-label { font-size: .78rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--text-soft); }
-.partners-logos { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 14px; }
-.partners-logos span { font-weight: 700; font-size: 1.05rem; color: #aeb8b7; transition: color .3s; }
-.partners-logos span:hover { color: var(--green-dark); }
+.partners-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 14px; }
+.partners-logos img {
+  width: 82px; height: 58px; object-fit: contain;
+  background: var(--white); border: 1px solid var(--gray-border); border-radius: 10px;
+  padding: 8px; box-shadow: 0 8px 20px rgba(6, 44, 40, .06);
+  transition: transform .3s var(--ease), box-shadow .3s, border-color .3s;
+}
+.partners-logos img:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(6, 44, 40, .1); border-color: rgba(25,197,181,.45); }
 
 /* Hero visual */
 .hero-visual { position: relative; aspect-ratio: 1/1; max-width: 460px; margin-inline: auto; }
@@ -466,29 +471,6 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); font-weight: 800; line-height: 1.1
 .premium-card--cta h3 { color: var(--white); }
 .premium-card--cta p { color: rgba(255,255,255,.78); margin-bottom: 22px; }
 
-/* ===================== LINHA DO TEMPO ===================== */
-.timeline-sec { background: var(--gray-light); }
-.timeline { max-width: 720px; margin: 0 auto; position: relative; padding-left: 8px; }
-.timeline::before {
-  content: ''; position: absolute; left: 28px; top: 10px; bottom: 10px; width: 2px;
-  background: linear-gradient(180deg, var(--turquoise), rgba(25,197,181,.2));
-}
-.tl-item { display: flex; gap: 26px; padding-bottom: 34px; position: relative; }
-.tl-item:last-child { padding-bottom: 0; }
-.tl-dot {
-  width: 56px; height: 56px; flex-shrink: 0; border-radius: 50%; z-index: 2;
-  background: var(--white); border: 2px solid var(--turquoise); color: var(--turquoise-dark);
-  display: grid; place-items: center; font-weight: 800; font-size: 1.25rem;
-  box-shadow: 0 0 0 6px var(--gray-light), var(--shadow-sm);
-  transition: transform .35s var(--ease), background .35s, color .35s;
-}
-.tl-item:hover .tl-dot { background: var(--turquoise); color: var(--white); transform: scale(1.06); }
-.tl-dot--final { background: var(--turquoise); border-color: var(--turquoise); }
-.tl-dot--final svg { width: 24px; height: 24px; color: var(--white); }
-.tl-content { padding-top: 8px; }
-.tl-content h3 { color: var(--green-dark); font-size: 1.2rem; margin-bottom: 5px; }
-.tl-content p { color: var(--text-soft); font-size: .96rem; }
-
 /* ===================== PARCEIROS (tom verde suave) ===================== */
 .partners {
   background:
@@ -497,11 +479,13 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); font-weight: 800; line-height: 1.1
 }
 .partners-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .partner-card {
+  min-height: 150px; display: grid; place-items: center;
   background: var(--white); border: 1px solid var(--gray-border); border-radius: 14px;
-  padding: 30px 18px; text-align: center; font-weight: 700; font-size: 1.05rem;
-  color: #9aa6a5; transition: color .3s, transform .3s var(--ease), box-shadow .3s, border-color .3s;
+  padding: 24px 18px; text-align: center;
+  transition: transform .3s var(--ease), box-shadow .3s, border-color .3s;
 }
-.partner-card:hover { color: var(--green-dark); transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: transparent; }
+.partner-card img { width: min(100%, 132px); height: 94px; object-fit: contain; }
+.partner-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: transparent; }
 
 /* ===================== DEPOIMENTOS ===================== */
 .testimonials { background: var(--white); }
